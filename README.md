@@ -15,7 +15,7 @@
 
 ## About
 
-High-performing, UK-trained R&D Scientist-Engineer specializing in science and engineering, with a proven record of technical distinction, measurable industry impact, and international recognition across 10+ years of multidisciplinary engineering and 8+ years of applied R&D.
+Results-driven, UK-trained R&D Scientist-Engineer specializing in science and engineering, with a proven record of technical distinction, measurable industry impact, and international recognition across 10+ years of multidisciplinary engineering and 8+ years of applied R&D.
 
 I bridge advanced science, multidisciplinary engineering, project management, Lean improvement, and innovation to transform complex physical problems into validated technologies and product-ready systems. 
 
