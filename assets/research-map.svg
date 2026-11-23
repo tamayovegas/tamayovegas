@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Six research fields in a connected procedure</title>
+  <desc id="desc">A procedural research and engineering workflow through six fields, from scientific computing to leadership and technology transfer, looping through evidence and refinement.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#28C76F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <filter id="shadow" x="-15%" y="-20%" width="130%" height="145%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000000" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="1200" height="620" rx="28" fill="#080B09"/>
+  <path d="M45 0 H1155 Q1200 0 1200 45 V575 Q1200 620 1155 620 H45 Q0 620 0 575 V45 Q0 0 45 0Z" fill="none" stroke="#28C76F" stroke-opacity=".35" stroke-width="2"/>
+  <text x="600" y="62" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="1">RESEARCH &amp; ENGINEERING PROCEDURE</text>
+  <path d="M135 116 H1065" stroke="#28C76F" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Forward procedure: read across the top, then back across the bottom. -->
+  <g fill="none" stroke="#28C76F" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M365 229 H415"/><path d="M765 229 H815"/>
+    <path d="M990 300 V388"/>
+    <path d="M815 461 H765"/><path d="M415 461 H365"/>
+  </g>
+  <path d="M190 461 H92 V229 H115" fill="none" stroke="#28C76F" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round" marker-end="url(#arrow)"/>
+
+  <g font-family="Arial,sans-serif" filter="url(#shadow)">
+    <g transform="translate(115 170)"><rect width="250" height="118" rx="18" fill="#FFFFFF"/><rect width="250" height="8" rx="4" fill="#28C76F"/><text x="22" y="43" fill="#15984C" font-size="15" font-weight="700">01</text><text x="22" y="82" fill="#080B09" font-size="18" font-weight="700">Scientific Computing</text></g>
+    <g transform="translate(415 170)"><rect width="350" height="118" rx="18" fill="#FFFFFF"/><rect width="350" height="8" rx="4" fill="#28C76F"/><text x="22" y="43" fill="#15984C" font-size="15" font-weight="700">02</text><text x="22" y="82" fill="#080B09" font-size="20" font-weight="700">Science &amp; Nanotechnology</text></g>
+    <g transform="translate(815 170)"><rect width="350" height="118" rx="18" fill="#FFFFFF"/><rect width="350" height="8" rx="4" fill="#28C76F"/><text x="22" y="43" fill="#15984C" font-size="15" font-weight="700">03</text><text x="22" y="82" fill="#080B09" font-size="20" font-weight="700">Science Electromagnetism</text></g>
+    <g transform="translate(815 402)"><rect width="350" height="118" rx="18" fill="#FFFFFF"/><rect width="350" height="8" rx="4" fill="#28C76F"/><text x="22" y="43" fill="#15984C" font-size="15" font-weight="700">04</text><text x="22" y="82" fill="#080B09" font-size="20" font-weight="700">Engineering, Modelling</text><text x="22" y="105" fill="#080B09" font-size="20" font-weight="700">&amp; Mechatronics</text></g>
+    <g transform="translate(415 402)"><rect width="350" height="118" rx="18" fill="#FFFFFF"/><rect width="350" height="8" rx="4" fill="#28C76F"/><text x="22" y="43" fill="#15984C" font-size="15" font-weight="700">05</text><text x="22" y="82" fill="#080B09" font-size="20" font-weight="700">Industrial Engineering</text><text x="22" y="105" fill="#080B09" font-size="20" font-weight="700">&amp; Field Delivery</text></g>
+    <g transform="translate(115 402)"><rect width="250" height="118" rx="18" fill="#FFFFFF"/><rect width="250" height="8" rx="4" fill="#28C76F"/><text x="22" y="43" fill="#15984C" font-size="15" font-weight="700">06</text><text x="22" y="78" fill="#080B09" font-size="18" font-weight="700">Leadership, Education</text><text x="22" y="102" fill="#080B09" font-size="18" font-weight="700">&amp; Technology Transfer</text></g>
+  </g>
+
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="600" y="348" fill="#28C76F" font-size="14" font-weight="700" letter-spacing="2">ITERATIVE R&amp;D CYCLE</text>
+    <text x="600" y="374" fill="#FFFFFF" font-size="16" font-weight="700">Research → Engineer → Deliver → Refine</text>
+  </g>
+</svg>
