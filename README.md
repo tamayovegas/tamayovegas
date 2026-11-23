@@ -17,22 +17,20 @@
 
 Results-driven, UK-trained R&D Scientist-Engineer specializing in science and engineering, with a proven record of technical distinction, measurable industry impact, and international recognition across 10+ years of multidisciplinary engineering and 8+ years of applied R&D.
 
-I bridge advanced science, multidisciplinary engineering, project management, Lean improvement, and innovation to transform complex physical problems into validated technologies and product-ready systems. 
+I bridge advanced science, multidisciplinary engineering, project management, Lean improvement, and innovation to transform complex physical problems into validated technologies and product-ready systems.
 
 I lead work across the complete development lifecycle—from requirements, feasibility studies, and computational modeling to design, simulation, prototyping, testing, validation, documentation, and delivery.
 
 My expertise integrates electromagnetics, RF, MEMS, sensors, nanotechnology mechatronics, systems engineering, scientific computing, Multiphysics modeling, robotics, and Physical AI.
 
-
 My research and development combine electromagnetic, mechanical, diffusion, electrical-network, and materials models with experimental measurements. I have designed and validated RF sensing architectures, antennas, resonators, nanocomposite materials, embedded systems, autonomous platforms, and AI-enabled engineering applications.
-
 
 My focus is move scientific research toward reliable products and real-world deploymen
 
-<p align="center"><strong>Physics-Led Research and Development→ Modelling → Simulations → Test → Evaluation </strong></p>
+<p align="center"><strong>Physics-Led Research and Development → Modelling → Simulations → Test → Evaluation</strong></p>
 
 <p align="center"><strong>🧭 Quick navigation</strong><br />
-<a href="#about">About</a> ·<a href="#six-research-areas">Six Research Areas</a> · <a href="#science--engineering-stack">Science &amp; Engineering Stack</a> ·  · <a href="#skills--interests">Skills &amp; Interests</a> · <a href="#connect">Connect</a>
+<a href="#about">About</a> · <a href="#six-research-areas">Six Research Areas</a> · <a href="#science--engineering-stack">Science &amp; Engineering Stack</a> · <a href="#skills--interests">Skills &amp; Interests</a> · <a href="#connect">Connect</a>
 </p>
 
 ---
@@ -45,14 +43,15 @@ The six areas organize my portfolio, but their projects have different evidence 
 
 | Area | Representative work |
 | :-- | :-- |
-| [🔬 **01 · Advanced Science Nanotechnology**](#advanced-science-nanotechnology) | CNT/epoxy degradation, agglomeration, and temperature-dependent mechanics. |
-| [📡 **02 · Advanced Science Electromagnetism**](#advanced-science-electromagnetism) | Antennas, resonators, VNA processing, and contactless sensing. |
-| [🧮 **03 · Scientific Computing and Computational Engineering**](#scientific-computing-and-computational-engineering) | RVE/FEA, DEM, motion planning, numerical comparison, and AI workflows. |
-| [🤖 **04 · Advanced Mechatronics Engineering**](#advanced-mechatronics-engineering) | Integrated robotic mechanisms, electronics, control, and prototypes. |
-| [🏭 **05 · Industrial Engineering and Field Delivery**](#industrial-engineering-and-field-delivery) | Commissioning, monitoring, telecommunications, and project delivery. |
-| [🤝 **06 · Leadership, Project Management Engineering and Technology Transfer**](#leadership-project-management-engineering-and-technology-transfer) | Research coordination, laboratories, education, and technology transfer. |
+| [🧮 **01 · Scientific Computing**](#scientific-computing-and-computational-engineering) | RVE/FEA, DEM, motion planning, numerical comparison, robotics, AI, ML, DL, and computational workflows. |
+| [🔬 **02 · Science & Nanotechnology**](#advanced-science-nanotechnology) | CNT/epoxy degradation, agglomeration, and temperature-dependent mechanics. |
+| [📡 **03 · Science Electromagnetism**](#advanced-science-electromagnetism) | Antennas, resonators, VNA processing, and contactless sensing. |
+| [🤖 **04 · Engineering, Modelling & Mechatronics**](#advanced-mechatronics-engineering) | Integrated robotic mechanisms, electronics, control, and prototypes. |
+| [🏭 **05 · Industrial Engineering & Field Delivery**](#industrial-engineering-and-field-delivery) | Commissioning, monitoring, telecommunications, and project delivery. |
+| [🤝 **06 · Leadership, Education & Technology Transfer**](#leadership-project-management-engineering-and-technology-transfer) | Research coordination, laboratories, education, and technology transfer. |
 
 The visuals below are measurement-derived plots, computational output, or explanatory diagrams—not interchangeable forms of evidence. Their sources and limitations are in the [figure provenance notes](docs/figure-provenance.md).
+
 ## Science & Engineering Stack
 
 ### Programming languages
@@ -73,10 +72,32 @@ The visuals below are measurement-derived plots, computational output, or explan
 | <img src="assets/icons/fem.svg" alt="Finite-element mesh icon" width="25" /> **FEM / FEA** | Mechanical, diffusion, and electromagnetic field modelling; comparison with experiments. |
 | <img src="assets/icons/dem.svg" alt="Discrete-element particles icon" width="25" /> **DEM** | Particle-contact modelling, including the supplied backhoe-tooth wear study. |
 | <img src="assets/icons/rf.svg" alt="Radio-frequency waves icon" width="25" /> **RF & materials characterization** | Antennas, resonators, VNA/NanoVNA S-parameters, DMA, nanoindentation, and conductivity measurements. |
-| <img src="assets/icons/ai.svg" alt="AI network icon" width="25" /> **AI & physical AI** | RAG and PINN research workflows, applied ML/DL and computer vision, and Omniverse/Isaac Sim/Jetson education and prototyping. |
+| <img src="assets/icons/ai.svg" alt="AI network icon" width="25" /> **AI, ML, DL & physical AI** | RAG and PINN research workflows, applied machine learning and deep learning, computer vision, and Omniverse/Isaac Sim/Jetson education and prototyping. |
+| **Robotics & mechatronics** | Motion planning, robotic mechanisms, embedded systems, sensing, control, and autonomous-platform concepts. |
 
 **Engineering software:** MATLAB · Python · CST Studio Suite · ANSYS HFSS · COMSOL · Abaqus · SolidWorks. Tool mentions describe the supplied research and portfolio work; they are not a claim that every tool was used in every project.
-### Advanced Science Nanotechnology
+
+### Scientific Computing
+
+I use scientific code to test explanations against data, then make the modelling assumptions and comparisons visible. This field connects computational engineering with the rest of my profile, including nanotechnology, electromagnetics, robotics, AI, machine learning, and deep learning.
+
+| Highlight | Evidence |
+| :-- | :-- |
+| **CNT multiscale models** | RVE/FEA, resistor networks, simulation tables, and model-versus-experiment figures. |
+| **DEM and motion planning** | Backhoe-tooth wear study and supplied MATLAB map-processing experiments; simulation and computational outputs. |
+| **Robotics and intelligent systems** | Motion-planning experiments, robotic mechanisms, embedded systems, and autonomous-platform concepts. |
+| **AI, ML, and DL research workflows** | PINN computational work, MATLAB/Python retrieval prototypes, and applied AI/ML/DL methods; exploratory implementations. |
+
+<details>
+<summary><strong>Explore a supplied motion-planning map processed in MATLAB</strong></summary>
+
+![Occupancy grid generated from the supplied motion-planning image](assets/evidence/matlab-occupancy-grid.png)
+
+**Evidence:** generated computational output from the archived `Plano.jpg` map and MATLAB `Grid1.m` workflow. The grid demonstrates map processing; no independently calibrated physical distance or robot-performance result is claimed by this preview.
+
+</details>
+
+### Science & Nanotechnology
 
 I connect changes in a CNT/epoxy nanocomposite's physical state to its mechanical, electrical, and RF response.
 
@@ -94,7 +115,7 @@ I connect changes in a CNT/epoxy nanocomposite's physical state to its mechanica
 
 </details>
 
-### Advanced Science Electromagnetism
+### Science Electromagnetism
 
 The research connects electromagnetic design with instrument readings, especially where a material or void changes a resonant response.
 
@@ -112,26 +133,7 @@ The research connects electromagnetic design with instrument readings, especiall
 
 </details>
 
-### Scientific Computing and Computational Engineering
-
-I use scientific code to test explanations against data, then make the modelling assumptions and comparisons visible.
-
-| Highlight | Evidence |
-| :-- | :-- |
-| **CNT multiscale models** | RVE/FEA, resistor networks, simulation tables, and model-versus-experiment figures. |
-| **DEM and motion planning** | Backhoe-tooth wear study and supplied MATLAB map-processing experiments; simulation and computational outputs. |
-| **AI research workflows** | PINN computational work and MATLAB/Python retrieval prototypes; methods and exploratory implementations. |
-
-<details>
-<summary><strong>Explore a supplied motion-planning map processed in MATLAB</strong></summary>
-
-![Occupancy grid generated from the supplied motion-planning image](assets/evidence/matlab-occupancy-grid.png)
-
-**Evidence:** generated computational output from the archived `Plano.jpg` map and MATLAB `Grid1.m` workflow. The grid demonstrates map processing; no independently calibrated physical distance or robot-performance result is claimed by this preview.
-
-</details>
-
-### Advanced Mechatronics Engineering
+### Engineering, Modelling & Mechatronics
 
 **Robotic-turtle concept/prototype:** a sand-walking mechanism that brings structure, actuation, electronics, sensing, and control into one engineering system.
 
@@ -148,7 +150,7 @@ I use scientific code to test explanations against data, then make the modelling
 
 </details>
 
-### Industrial Engineering and Field Delivery
+### Industrial Engineering & Field Delivery
 
 This area follows requirements through design, commissioning, monitoring, and improvement. The outcomes below are **portfolio-reported project records**, not laboratory datasets.
 
@@ -166,7 +168,7 @@ This area follows requirements through design, commissioning, monitoring, and im
 
 </details>
 
-### Leadership, Project Management Engineering and Technology Transfer
+### Leadership, Education & Technology Transfer
 
 I connect individual investigations to teams, laboratories, education, and applied transfer—not only to publications or prototypes.
 
@@ -188,14 +190,19 @@ I connect individual investigations to teams, laboratories, education, and appli
 
 | 🔭 Research skill | 🌱 Where I want to keep building |
 | :-- | :-- |
+| **Scientific computing and computational engineering** — connecting models, simulations, and data to explain physical and engineering systems. | Reproducible multiphysics workflows and trustworthy scientific computing. |
+| **Robotics and mechatronics** — motion planning, robotic mechanisms, embedded systems, sensing, and control. | Autonomous platforms and intelligent physical systems. |
+| **AI, machine learning, and deep learning** — PINN and retrieval workflows, computer vision, and applied AI methods. | AI-assisted engineering and physical AI. |
 | **Material-to-signal reasoning** — connecting nanocomposite morphology, transport, mechanics, and RF response. | Contactless monitoring of materials in harsh environments. |
-| **Model–measurement comparison** — testing RVE/FEA, diffusion, electrical, and electromagnetic models against experiments. | Reproducible multiphysics workflows and trustworthy scientific computing. |
+| **Model–measurement comparison** — testing RVE/FEA, diffusion, electrical, and electromagnetic models against experiments. | Reproducible comparisons between computational models and experimental evidence. |
 | **Instrument-to-system integration** — moving from VNA data and resonant structures to sensing concepts and prototypes. | Wireless/passive sensing, embedded intelligence, and mechatronic systems. |
-| **Research-to-team transfer** — scientific programming, laboratories, teaching, and multidisciplinary delivery. | AI-assisted engineering, physical AI, and collaborations that reach real deployments. |
+| **Research-to-team transfer** — scientific programming, laboratories, teaching, and multidisciplinary delivery. | Collaborations that help engineering research reach real-world deployment. |
+
+These skills and interests connect across all six research areas, from scientific computing and physical science through robotics, intelligent systems, industrial delivery, education, and technology transfer.
 
 ## Connect
 
-I welcome research and engineering conversations about contactless sensing, computational materials, RF instrumentation, robotics, and research-to-prototype collaboration.
+I welcome research and engineering conversations about contactless sensing, computational materials, RF instrumentation, robotics, AI, machine learning, deep learning, and research-to-prototype collaboration.
 
 ✉️ [Email](mailto:mstv.engineering@gmail.com) · 🐙 [GitHub](https://github.com/tamayovegas) · 🤝 [LinkedIn](https://www.linkedin.com/in/sebastian-tamayo) · 🔬 [Research website](https://tamayovegas.com/) · 📖 [Blog](https://www.bambootech.space/)
 
