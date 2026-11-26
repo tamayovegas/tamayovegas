@@ -44,7 +44,7 @@ The six areas organize my portfolio, but their projects have different evidence 
 | Area | Representative work |
 | :-- | :-- |
 | [🧮 **01 · Scientific Computing**](#scientific-computing-and-computational-engineering) | RVE/FEA, DEM, motion planning, numerical comparison, robotics, AI, ML, DL, and computational workflows. |
-| [🔬 **02 · Science & Nanotechnology**](#advanced-science-nanotechnology) | CNT/epoxy degradation, agglomeration, and temperature-dependent mechanics. |
+| [🔬 **02 · Science Nanotechnology**](#advanced-science-nanotechnology) | CNT/epoxy degradation, agglomeration, and temperature-dependent mechanics. |
 | [📡 **03 · Science Electromagnetism**](#advanced-science-electromagnetism) | Antennas, resonators, VNA processing, and contactless sensing. |
 | [🤖 **04 · Engineering, Modelling & Mechatronics**](#advanced-mechatronics-engineering) | Integrated robotic mechanisms, electronics, control, and prototypes. |
 | [🏭 **05 · Industrial Engineering & Field Delivery**](#industrial-engineering-and-field-delivery) | Commissioning, monitoring, telecommunications, and project delivery. |
@@ -97,7 +97,7 @@ I use scientific code to test explanations against data, then make the modelling
 
 </details>
 
-### Science & Nanotechnology
+### Science Nanotechnology
 
 I connect changes in a CNT/epoxy nanocomposite's physical state to its mechanical, electrical, and RF response.
 
